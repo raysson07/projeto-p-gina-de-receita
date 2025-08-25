@@ -33,7 +33,7 @@ Esta página apresenta uma receita detalhada e fácil de seguir para preparar um
 
 ## 🔖 Layout
 
-Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/design/Mqv62gtaQGH0b5PA7S2yi9/P%C3%A1gina-de-receita-(Community)?m=auto&t=DlLcfk0hUAKlvLUP-6). É necessário ter conta no [Figma](https://figma.com). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/design/Mqv62gtaQGH0b5PA7S2yi9/P%C3%A1gina-de-receita-(Community)?m=auto&t=DlLcfk0hUAKlvLUP-6). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
 
 ## 📝Licença
 
